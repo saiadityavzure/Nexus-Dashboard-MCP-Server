@@ -1,0 +1,203 @@
+{
+  "host": "https://10.212.212.80",
+  "fabric": "",
+  "switch": "",
+  "summary": {
+    "total": 30,
+    "pass": 6,
+    "warn": 2,
+    "fail": 1,
+    "skip": 21
+  },
+  "results": [
+    {
+      "name": "discover fabrics",
+      "status": "WARN",
+      "reason": "Expected list, got dict",
+      "ms": 156,
+      "code": 200
+    },
+    {
+      "name": "test_connection [fabricsSummaryBrief]",
+      "status": "PASS",
+      "reason": "ok",
+      "ms": 54,
+      "code": 200
+    },
+    {
+      "name": "test_connection [switches/summary]",
+      "status": "PASS",
+      "reason": "ok",
+      "ms": 230,
+      "code": 200
+    },
+    {
+      "name": "get_fabrics",
+      "status": "WARN",
+      "reason": "Expected list, got dict",
+      "ms": 46,
+      "code": 200
+    },
+    {
+      "name": "get_fabric_detail",
+      "status": "SKIP",
+      "reason": "no fabric",
+      "ms": 0
+    },
+    {
+      "name": "get_fabric_summary",
+      "status": "SKIP",
+      "reason": "no fabric",
+      "ms": 0
+    },
+    {
+      "name": "get_switches",
+      "status": "SKIP",
+      "reason": "no fabric",
+      "ms": 0
+    },
+    {
+      "name": "get_switch_detail",
+      "status": "SKIP",
+      "reason": "no switch",
+      "ms": 0
+    },
+    {
+      "name": "get_vrfs",
+      "status": "SKIP",
+      "reason": "no fabric",
+      "ms": 0
+    },
+    {
+      "name": "get_vrf_attachments",
+      "status": "SKIP",
+      "reason": "no VRF",
+      "ms": 0
+    },
+    {
+      "name": "create_vrf [endpoint check]",
+      "status": "SKIP",
+      "reason": "no fabric",
+      "ms": 0
+    },
+    {
+      "name": "attach_vrf [endpoint check]",
+      "status": "SKIP",
+      "reason": "no fabric",
+      "ms": 0
+    },
+    {
+      "name": "deploy_vrf [endpoint check]",
+      "status": "SKIP",
+      "reason": "no fabric",
+      "ms": 0
+    },
+    {
+      "name": "get_networks",
+      "status": "SKIP",
+      "reason": "no fabric",
+      "ms": 0
+    },
+    {
+      "name": "get_network_attachments",
+      "status": "SKIP",
+      "reason": "no network",
+      "ms": 0
+    },
+    {
+      "name": "create_network [endpoint check]",
+      "status": "SKIP",
+      "reason": "no fabric",
+      "ms": 0
+    },
+    {
+      "name": "attach_network [endpoint check]",
+      "status": "SKIP",
+      "reason": "no fabric",
+      "ms": 0
+    },
+    {
+      "name": "deploy_network [endpoint check]",
+      "status": "SKIP",
+      "reason": "no fabric",
+      "ms": 0
+    },
+    {
+      "name": "get_interfaces [fabric overview]",
+      "status": "SKIP",
+      "reason": "no fabric",
+      "ms": 0
+    },
+    {
+      "name": "get_interfaces [switch detail]",
+      "status": "SKIP",
+      "reason": "no switch",
+      "ms": 0
+    },
+    {
+      "name": "provision_interface [endpoint check]",
+      "status": "SKIP",
+      "reason": "no switch",
+      "ms": 0
+    },
+    {
+      "name": "deploy_interface [endpoint check]",
+      "status": "SKIP",
+      "reason": "no switch",
+      "ms": 0
+    },
+    {
+      "name": "exec_nxapi [endpoint check]",
+      "status": "SKIP",
+      "reason": "no switch",
+      "ms": 0
+    },
+    {
+      "name": "get_topology [switches]",
+      "status": "SKIP",
+      "reason": "no fabric",
+      "ms": 0
+    },
+    {
+      "name": "get_topology [links]",
+      "status": "SKIP",
+      "reason": "no fabric",
+      "ms": 0
+    },
+    {
+      "name": "get_alarms",
+      "status": "PASS",
+      "reason": "ok",
+      "ms": 100,
+      "code": 200
+    },
+    {
+      "name": "get_events",
+      "status": "FAIL",
+      "reason": "HTTP 404 \u2014 endpoint wrong for this NDFC version",
+      "ms": 49,
+      "code": 404
+    },
+    {
+      "name": "query_ndfc [manage]",
+      "status": "PASS",
+      "reason": "ok",
+      "ms": 48,
+      "code": 200
+    },
+    {
+      "name": "query_ndfc [ndfc]",
+      "status": "PASS",
+      "reason": "2 items",
+      "ms": 76,
+      "code": 200
+    },
+    {
+      "name": "query_ndfc [analyze]",
+      "status": "PASS",
+      "reason": "ok",
+      "ms": 72,
+      "code": 200
+    }
+  ]
+}

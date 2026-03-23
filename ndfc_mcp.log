@@ -1,0 +1,5974 @@
+2026-03-23 14:46:10  INFO      ============================================================
+2026-03-23 14:46:10  INFO      NDFC MCP Server v4 starting
+2026-03-23 14:46:10  INFO      Host       : https://10.212.212.80
+2026-03-23 14:46:10  INFO      ND user    : admin
+2026-03-23 14:46:10  INFO      API key    : ab6d87...36a1
+2026-03-23 14:46:10  INFO      Log file   : /home/aiscaler-geetha/Desktop/NDFC_MCP_Server/ndfc_mcp.log
+2026-03-23 14:46:10  INFO      ============================================================
+2026-03-23 14:46:10  INFO      Starting MCP server — transport=SSE host=0.0.0.0 port=9002
+2026-03-23 14:46:22  INFO      Processing request of type ListToolsRequest
+2026-03-23 14:46:30  INFO      Processing request of type ListToolsRequest
+2026-03-23 14:46:43  INFO      Processing request of type CallToolRequest
+2026-03-23 14:46:43  INFO      ──────────────────────────────────────────────────
+2026-03-23 14:46:43  INFO      >> TOOL    : get_fabrics
+2026-03-23 14:46:43  INFO         GET https://10.212.212.80/api/v1/manage/fabricsSummaryBrief
+2026-03-23 14:46:43  INFO      HTTP Request: GET https://10.212.212.80/api/v1/manage/fabricsSummaryBrief "HTTP/1.1 200 OK"
+2026-03-23 14:46:43  INFO         STATUS  : 200  (164 ms)
+2026-03-23 14:46:43  INFO         RESULT  : dict — exact LLM payload below:
+2026-03-23 14:46:43  INFO         LLM PAYLOAD:
+{
+  "fabrics": [
+    {
+      "alertSuspend": "disabled",
+      "bgpAsn": "100",
+      "displayFabricType": "vxlanIbgp",
+      "fabricName": "site1",
+      "featureUsage": {
+        "controller": "NDFC411"
+      },
+      "licenseTier": "premier",
+      "local": true,
+      "location": {
+        "latitude": 37.33939,
+        "longitude": -121.89496
+      },
+      "ownerCluster": "NDFC411",
+      "securityDomain": "all",
+      "type": "vxlanIbgp"
+    }
+  ]
+}
+2026-03-23 14:47:02  INFO      Processing request of type CallToolRequest
+2026-03-23 14:47:02  INFO      ──────────────────────────────────────────────────
+2026-03-23 14:47:02  INFO      >> TOOL    : get_switches
+2026-03-23 14:47:02  INFO         GET https://10.212.212.80/api/v1/manage/fabrics/site1/switches
+2026-03-23 14:47:02  INFO      HTTP Request: GET https://10.212.212.80/api/v1/manage/fabrics/site1/switches "HTTP/1.1 200 OK"
+2026-03-23 14:47:02  INFO         STATUS  : 200  (149 ms)
+2026-03-23 14:47:02  INFO         RESULT  : dict — exact LLM payload below:
+2026-03-23 14:47:02  INFO         LLM PAYLOAD:
+{
+  "meta": {
+    "counts": {
+      "remaining": 0,
+      "total": 3
+    }
+  },
+  "switches": [
+    {
+      "additionalData": {
+        "configSyncStatus": "inSync",
+        "discoveryStatus": "ok",
+        "domainName": "",
+        "hypershieldConnectivityStatus": "notApplicable",
+        "hypershieldTenant": "",
+        "meta": {
+          "switchDbId": 66760,
+          "switchUuid": "DCNM-UUID-66790"
+        },
+        "remoteCredentialStore": "local",
+        "smartSwitch": false,
+        "sourceInterfaceName": "mgmt0",
+        "sourceVrfName": "management",
+        "systemMode": "normal",
+        "usage": "others",
+        "username": "admin",
+        "vendor": "Cisco"
+      },
+      "advisoryLevel": "none",
+      "alertSuspend": "disabled",
+      "anomalyLevel": "minor",
+      "fabricManagementIp": "10.211.211.11",
+      "fabricName": "site1",
+      "fabricType": "vxlanIbgp",
+      "hostname": "leaf1",
+      "model": "N9K-C9300v",
+      "serialNumber": "9ZJR6TS70TU",
+      "softwareVersion": "10.3(1)",
+      "switchId": "9ZJR6TS70TU",
+      "switchRole": "leaf",
+      "systemUpTime": "01:35:57",
+      "vpcConfigured": false
+    },
+    {
+      "additionalData": {
+        "configSyncStatus": "inSync",
+        "discoveryStatus": "ok",
+        "domainName": "",
+        "hypershieldConnectivityStatus": "notApplicable",
+        "hypershieldTenant": "",
+        "meta": {
+          "switchDbId": 66810,
+          "switchUuid": "DCNM-UUID-66840"
+        },
+        "remoteCredentialStore": "local",
+        "smartSwitch": false,
+        "sourceInterfaceName": "mgmt0",
+        "sourceVrfName": "management",
+        "systemMode": "normal",
+        "usage": "others",
+        "username": "admin",
+        "vendor": "Cisco"
+      },
+      "advisoryLevel": "none",
+      "alertSuspend": "disabled",
+      "anomalyLevel": "minor",
+      "fabricManagementIp": "10.211.211.12",
+      "fabricName": "site1",
+      "fabricType": "vxlanIbgp",
+      "hostname": "leaf2",
+      "model": "N9K-C9300v",
+      "serialNumber": "9KQL67KUVBA",
+      "softwareVersion": "10.3(1)",
+      "switchId": "9KQL67KUVBA",
+      "switchRole": "leaf",
+      "systemUpTime": "01:36:01",
+      "vpcConfigured": false
+    },
+    {
+      "additionalData": {
+        "configSyncStatus": "inSync",
+        "discoveryStatus": "ok",
+        "domainName": "",
+        "hypershieldConnectivityStatus": "notApplicable",
+        "hypershieldTenant": "",
+        "meta": {
+          "switchDbId": 66860,
+          "switchUuid": "DCNM-UUID-66890"
+        },
+        "remoteCredentialStore": "local",
+        "smartSwitch": false,
+        "sourceInterfaceName": "mgmt0",
+        "sourceVrfName": "management",
+        "systemMode": "normal",
+        "usage": "others",
+        "username": "admin",
+        "vendor": "Cisco"
+      },
+      "advisoryLevel": "none",
+      "alertSuspend": "disabled",
+      "anomalyLevel": "minor",
+      "fabricManagementIp": "10.211.211.10",
+      "fabricName": "site1",
+      "fabricType": "vxlanIbgp",
+      "hostname": "spine1",
+      "model": "N9K-C9300v",
+      "serialNumber": "9LEKINL53HH",
+      "softwareVersion": "10.3(1)",
+      "switchId": "9LEKINL53HH",
+      "switchRole": "borderGatewaySpine",
+      "systemUpTime": "01:36:00",
+      "vpcConfigured": false
+    }
+  ]
+}
+2026-03-23 14:47:14  INFO      Processing request of type CallToolRequest
+2026-03-23 14:47:14  INFO      ──────────────────────────────────────────────────
+2026-03-23 14:47:14  INFO      >> TOOL    : get_interfaces[switch]
+2026-03-23 14:47:14  INFO         GET https://10.212.212.80/appcenter/cisco/ndfc/api/v1/lan-fabric/rest/interface
+2026-03-23 14:47:14  INFO         PARAMS  : {'serialNumber': '9ZJR6TS70TU'}
+2026-03-23 14:47:15  INFO      HTTP Request: GET https://10.212.212.80/appcenter/cisco/ndfc/api/v1/lan-fabric/rest/interface?serialNumber=9ZJR6TS70TU "HTTP/1.1 200 OK"
+2026-03-23 14:47:15  INFO         STATUS  : 200  (68 ms)
+2026-03-23 14:47:15  INFO         RESULT  : 5 item(s) — exact LLM payload below:
+2026-03-23 14:47:15  INFO         LLM PAYLOAD:
+[
+  {
+    "policy": "int_trunk_host",
+    "interfaces": [
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/29",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74860",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/29",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/27",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74870",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/27",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/28",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74880",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/28",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/25",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74890",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/25",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/26",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74900",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/26",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/23",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74910",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/23",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/24",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74920",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/24",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/21",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74930",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/21",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/22",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74940",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/22",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/9",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74950",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/9",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/63",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74960",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/63",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/8",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74970",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/8",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/64",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74980",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/64",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/20",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80030",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/20",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/7",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80040",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/7",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/61",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80050",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/61",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/6",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80080",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/6",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/62",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80090",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/62",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/5",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80120",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/5",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/60",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80130",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/60",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/38",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80150",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/38",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/39",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80170",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/39",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/36",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80190",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/36",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/37",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80250",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/37",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/34",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80270",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/34",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/35",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80290",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/35",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/32",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80310",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/32",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/33",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80350",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/33",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/30",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80380",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/30",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/31",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80410",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/31",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/49",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80440",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/49",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/47",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80470",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/47",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/48",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80500",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/48",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/45",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80530",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/45",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/46",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80560",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/46",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/43",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80590",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/43",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/44",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80620",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/44",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/41",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80660",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/41",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/42",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80690",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/42",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/40",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80720",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/40",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/18",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80750",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/18",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/19",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80780",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/19",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/16",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80810",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/16",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/17",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80840",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/17",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/58",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80870",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/58",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/14",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80900",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/14",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/59",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80930",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/59",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/15",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80960",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/15",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/12",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80990",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/12",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/56",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81020",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/56",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/57",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81040",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/57",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/13",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81070",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/13",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/10",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81100",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/10",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/54",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81130",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/54",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/11",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81160",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/11",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/55",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81190",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/55",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/52",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81220",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/52",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/53",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81250",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/53",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/50",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81280",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/50",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/51",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81310",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/51",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/4",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81340",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/4",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/3",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81380",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/3",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/2",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81410",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/2",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      }
+    ]
+  },
+  {
+    "policy": "int_mgmt",
+    "interfaces": [
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "mgmt0",
+        "nvPairs": {
+          "ADMIN_STATE": "true",
+          "PRIORITY": "900",
+          "POLICY_DESC": "",
+          "CONF": "  ip address 10.211.211.11/24",
+          "POLICY_ID": "POLICY-74710",
+          "INTF_NAME": "mgmt0",
+          "DESC": "",
+          "CDP_ENABLE": "true"
+        }
+      }
+    ]
+  },
+  {
+    "policy": "int_fabric_loopback_11_1",
+    "interfaces": [
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "loopback0",
+        "nvPairs": {
+          "V6IP": "",
+          "IP": "10.2.0.3",
+          "PRIORITY": "301",
+          "FABRIC_NAME": "site1",
+          "POLICY_ID": "POLICY-82420",
+          "INTF_NAME": "loopback0",
+          "DESC": "Routing loopback interface",
+          "ROUTE_MAP_TAG": "",
+          "OSPF_AREA_ID": "0.0.0.0",
+          "ADMIN_STATE": "true",
+          "OSPF_AUTH_KEY_ID": "",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "OSPF_AUTH_KEY": "",
+          "LINK_STATE_ROUTING_TAG": "UNDERLAY",
+          "SECONDARY_IP": "",
+          "REPLICATION_MODE": "Multicast"
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "loopback1",
+        "nvPairs": {
+          "V6IP": "",
+          "IP": "10.3.0.3",
+          "PRIORITY": "301",
+          "FABRIC_NAME": "site1",
+          "POLICY_ID": "POLICY-86100",
+          "INTF_NAME": "loopback1",
+          "DESC": "VTEP loopback interface",
+          "ROUTE_MAP_TAG": "",
+          "OSPF_AREA_ID": "0.0.0.0",
+          "ADMIN_STATE": "true",
+          "OSPF_AUTH_KEY_ID": "",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "OSPF_AUTH_KEY": "",
+          "LINK_STATE_ROUTING_TAG": "UNDERLAY",
+          "SECONDARY_IP": "",
+          "REPLICATION_MODE": "Multicast"
+        }
+      }
+    ]
+  },
+  {
+    "policy": "int_fabric_num_11_1",
+    "interfaces": [
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/1",
+        "nvPairs": {
+          "IS_TYPE": "level-2",
+          "CREATE_UPDATE": "true",
+          "EXTRA_CONF_INTRA_LINKS": "",
+          "PRIORITY": "310",
+          "PIM_HELLO_AUTH_KEY": "",
+          "PTP": "false",
+          "INTF_NAME": "Ethernet1/1",
+          "DESC": "connected-to-spine1-Ethernet1/1",
+          "MTU": "9216",
+          "SPEED": "Auto",
+          "BFD_AUTH_KEY": "",
+          "BFD_ECHO_DISABLE": "false",
+          "OSPF_AREA_ID": "0.0.0.0",
+          "AIML": "false",
+          "POLICY_DESC": "",
+          "BFD_AUTH_KEY_ID": "",
+          "V6IP": "",
+          "INBAND_POAP_DHCP_SERVERS": "",
+          "FEC": "auto",
+          "IP": "10.4.0.6",
+          "FABRIC_NAME": "site1",
+          "ISIS_P2P_ENABLE": "",
+          "IP_RM_ID": "357",
+          "SUBNET_RM_ID": "355",
+          "POLICY_ID": "POLICY-86330",
+          "V6PREFIX": "126",
+          "BFD_ENABLE": "false",
+          "ISIS_AUTH_KEYCHAIN_NAME": "",
+          "PORT_TYPE_FABRIC": "",
+          "PREFIX": "30",
+          "ADMIN_STATE": "true",
+          "OSPF_AUTH_KEY_ID": "",
+          "CONF": "",
+          "GUI_EDIT": "",
+          "OSPF_AUTH_KEY": "",
+          "REPLICATION_MODE": "Multicast"
+        }
+      }
+    ]
+  },
+  {
+    "policy": "int_nve",
+    "interfaces": [
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "nve1",
+        "nvPairs": {
+          "SOURCE_INTF_NAME": "loopback1",
+          "ANYCAST_INTF_NAME": "",
+          "ADMIN_STATE": "true",
+          "PRIORITY": "310",
+          "POLICY_DESC": "",
+          "FABRIC_NAME": "site1",
+          "CONF": "",
+          "HD_TIME": "180",
+          "POLICY_ID": "POLICY-86220",
+          "INTF_NAME": "nve1",
+          "DESC": ""
+        }
+      }
+    ]
+  }
+]
+2026-03-23 15:14:06  INFO      Processing request of type ListToolsRequest
+2026-03-23 15:14:47  INFO      Processing request of type ListToolsRequest
+2026-03-23 15:15:38  INFO      Processing request of type ListToolsRequest
+2026-03-23 15:16:19  INFO      Processing request of type ListToolsRequest
+2026-03-23 15:17:14  INFO      Processing request of type CallToolRequest
+2026-03-23 15:17:14  INFO      ──────────────────────────────────────────────────
+2026-03-23 15:17:14  INFO      >> TOOL    : get_fabrics
+2026-03-23 15:17:14  INFO         GET https://10.212.212.80/api/v1/manage/fabricsSummaryBrief
+2026-03-23 15:17:14  INFO      HTTP Request: GET https://10.212.212.80/api/v1/manage/fabricsSummaryBrief "HTTP/1.1 200 OK"
+2026-03-23 15:17:14  INFO         STATUS  : 200  (58 ms)
+2026-03-23 15:17:14  INFO         RESULT  : dict — exact LLM payload below:
+2026-03-23 15:17:14  INFO         LLM PAYLOAD:
+{
+  "fabrics": [
+    {
+      "alertSuspend": "disabled",
+      "bgpAsn": "100",
+      "displayFabricType": "vxlanIbgp",
+      "fabricName": "site1",
+      "featureUsage": {
+        "controller": "NDFC411"
+      },
+      "licenseTier": "premier",
+      "local": true,
+      "location": {
+        "latitude": 37.33939,
+        "longitude": -121.89496
+      },
+      "ownerCluster": "NDFC411",
+      "securityDomain": "all",
+      "type": "vxlanIbgp"
+    }
+  ]
+}
+2026-03-23 15:19:46  INFO      Processing request of type CallToolRequest
+2026-03-23 15:19:46  INFO      ──────────────────────────────────────────────────
+2026-03-23 15:19:46  INFO      >> TOOL    : get_fabrics
+2026-03-23 15:19:46  INFO         GET https://10.212.212.80/api/v1/manage/fabricsSummaryBrief
+2026-03-23 15:19:46  INFO      HTTP Request: GET https://10.212.212.80/api/v1/manage/fabricsSummaryBrief "HTTP/1.1 200 OK"
+2026-03-23 15:19:46  INFO         STATUS  : 200  (54 ms)
+2026-03-23 15:19:46  INFO         RESULT  : dict — exact LLM payload below:
+2026-03-23 15:19:46  INFO         LLM PAYLOAD:
+{
+  "fabrics": [
+    {
+      "alertSuspend": "disabled",
+      "bgpAsn": "100",
+      "displayFabricType": "vxlanIbgp",
+      "fabricName": "site1",
+      "featureUsage": {
+        "controller": "NDFC411"
+      },
+      "licenseTier": "premier",
+      "local": true,
+      "location": {
+        "latitude": 37.33939,
+        "longitude": -121.89496
+      },
+      "ownerCluster": "NDFC411",
+      "securityDomain": "all",
+      "type": "vxlanIbgp"
+    }
+  ]
+}
+2026-03-23 15:21:57  INFO      Processing request of type ListToolsRequest
+2026-03-23 15:22:38  INFO      Processing request of type ListToolsRequest
+2026-03-23 15:25:10  INFO      Processing request of type ListToolsRequest
+2026-03-23 15:25:51  INFO      Processing request of type ListToolsRequest
+2026-03-23 15:28:17  INFO      Processing request of type CallToolRequest
+2026-03-23 15:28:17  INFO      ──────────────────────────────────────────────────
+2026-03-23 15:28:17  INFO      >> TOOL    : get_fabrics
+2026-03-23 15:28:17  INFO         GET https://10.212.212.80/api/v1/manage/fabricsSummaryBrief
+2026-03-23 15:28:17  INFO      HTTP Request: GET https://10.212.212.80/api/v1/manage/fabricsSummaryBrief "HTTP/1.1 200 OK"
+2026-03-23 15:28:17  INFO         STATUS  : 200  (60 ms)
+2026-03-23 15:28:17  INFO         RESULT  : dict — exact LLM payload below:
+2026-03-23 15:28:17  INFO         LLM PAYLOAD:
+{
+  "fabrics": [
+    {
+      "alertSuspend": "disabled",
+      "bgpAsn": "100",
+      "displayFabricType": "vxlanIbgp",
+      "fabricName": "site1",
+      "featureUsage": {
+        "controller": "NDFC411"
+      },
+      "licenseTier": "premier",
+      "local": true,
+      "location": {
+        "latitude": 37.33939,
+        "longitude": -121.89496
+      },
+      "ownerCluster": "NDFC411",
+      "securityDomain": "all",
+      "type": "vxlanIbgp"
+    }
+  ]
+}
+2026-03-23 15:28:27  INFO      Processing request of type CallToolRequest
+2026-03-23 15:28:27  INFO      ──────────────────────────────────────────────────
+2026-03-23 15:28:27  INFO      >> TOOL    : get_fabric_summary
+2026-03-23 15:28:27  INFO         GET https://10.212.212.80/api/v1/manage/fabrics/site1/summary
+2026-03-23 15:28:27  INFO      HTTP Request: GET https://10.212.212.80/api/v1/manage/fabrics/site1/summary "HTTP/1.1 200 OK"
+2026-03-23 15:28:27  INFO         STATUS  : 200  (299 ms)
+2026-03-23 15:28:27  INFO         RESULT  : dict — exact LLM payload below:
+2026-03-23 15:28:27  INFO         LLM PAYLOAD:
+{
+  "advisoryLevel": "notApplicable",
+  "alertSuspend": "disabled",
+  "anomalyLevel": "major",
+  "category": "fabric",
+  "connectivityStatus": "Up",
+  "connectivityStatusDescription": "NDFC Fabric on-boarded internally",
+  "featureStatus": {
+    "controller": "enabled"
+  },
+  "featureUsage": {
+    "controller": "NDFC411"
+  },
+  "licenseTier": "premier",
+  "local": true,
+  "location": {
+    "latitude": 37.33939,
+    "longitude": -121.89496
+  },
+  "management": {
+    "bgpAsn": "100",
+    "configSyncStatus": {
+      "syncStatus": "inSync"
+    },
+    "displayFabricType": "vxlanIbgp",
+    "securityGroup": {
+      "status": "disabled"
+    },
+    "type": "vxlanIbgp"
+  },
+  "meta": {
+    "allowedActions": [
+      "viewFabricOverview",
+      "manageAlertSuspend",
+      "editManagementSettings",
+      "editGeneralSettings",
+      "deleteFabric",
+      "createFabricBackup",
+      "restoreFabricBackup",
+      "manageEndPointLocator",
+      "vxlanOam",
+      "updateSecurityDomain",
+      "addSwitchToFabric",
+      "recalculateIntent",
+      "deployIntent",
+      "addLink",
+      "deploymentFreezeModeEnable",
+      "deploymentFreezeModeDisable"
+    ]
+  },
+  "name": "site1",
+  "ownerCluster": "NDFC411",
+  "securityDomain": "all",
+  "softwareVersions": [
+    "10.3(1)"
+  ],
+  "telemetryCollection": false,
+  "trafficTroubleshootJobSupport": {
+    "supported": false
+  }
+}
+2026-03-23 15:34:13  INFO      Processing request of type CallToolRequest
+2026-03-23 15:34:13  INFO      ──────────────────────────────────────────────────
+2026-03-23 15:34:13  INFO      >> TOOL    : get_switches
+2026-03-23 15:34:13  INFO         GET https://10.212.212.80/api/v1/manage/fabrics/leaf1/switches
+2026-03-23 15:34:13  INFO      HTTP Request: GET https://10.212.212.80/api/v1/manage/fabrics/leaf1/switches "HTTP/1.1 404 Not Found"
+2026-03-23 15:34:13  INFO         STATUS  : 404  (58 ms)
+2026-03-23 15:34:13  WARNING      ERROR   : 404 Resource not found: https://10.212.212.80/api/v1/manage/fabrics/leaf1/switches
+2026-03-23 15:34:19  INFO      Processing request of type CallToolRequest
+2026-03-23 15:34:19  INFO      ──────────────────────────────────────────────────
+2026-03-23 15:34:19  INFO      >> TOOL    : get_fabrics
+2026-03-23 15:34:19  INFO         GET https://10.212.212.80/api/v1/manage/fabricsSummaryBrief
+2026-03-23 15:34:19  INFO      HTTP Request: GET https://10.212.212.80/api/v1/manage/fabricsSummaryBrief "HTTP/1.1 200 OK"
+2026-03-23 15:34:19  INFO         STATUS  : 200  (54 ms)
+2026-03-23 15:34:19  INFO         RESULT  : dict — exact LLM payload below:
+2026-03-23 15:34:19  INFO         LLM PAYLOAD:
+{
+  "fabrics": [
+    {
+      "alertSuspend": "disabled",
+      "bgpAsn": "100",
+      "displayFabricType": "vxlanIbgp",
+      "fabricName": "site1",
+      "featureUsage": {
+        "controller": "NDFC411"
+      },
+      "licenseTier": "premier",
+      "local": true,
+      "location": {
+        "latitude": 37.33939,
+        "longitude": -121.89496
+      },
+      "ownerCluster": "NDFC411",
+      "securityDomain": "all",
+      "type": "vxlanIbgp"
+    }
+  ]
+}
+2026-03-23 15:34:26  INFO      Processing request of type CallToolRequest
+2026-03-23 15:34:26  INFO      ──────────────────────────────────────────────────
+2026-03-23 15:34:26  INFO      >> TOOL    : get_fabric_detail
+2026-03-23 15:34:26  INFO         GET https://10.212.212.80/api/v1/manage/fabrics/site1
+2026-03-23 15:34:26  INFO      HTTP Request: GET https://10.212.212.80/api/v1/manage/fabrics/site1 "HTTP/1.1 200 OK"
+2026-03-23 15:34:26  INFO         STATUS  : 200  (171 ms)
+2026-03-23 15:34:26  INFO         RESULT  : dict — exact LLM payload below:
+2026-03-23 15:34:26  INFO         LLM PAYLOAD:
+{
+  "alertSuspend": "disabled",
+  "category": "fabric",
+  "externalStreamingSettings": {
+    "email": [],
+    "messageBus": [],
+    "syslog": {
+      "collectionSettings": {
+        "anomalies": []
+      },
+      "facility": "",
+      "servers": []
+    }
+  },
+  "licenseTier": "premier",
+  "location": {
+    "latitude": 37.33939,
+    "longitude": -121.89496
+  },
+  "management": {
+    "type": "vxlanIbgp",
+    "netflowSettings": {
+      "netflow": false
+    },
+    "vpcLayer3PeerRouter": true,
+    "ptp": false,
+    "l3VniRange": "50000-59000",
+    "securityGroupTag": false,
+    "advertisePhysicalIp": false,
+    "fabricVpcQosPolicyName": "spine_qos_for_fabric_vpc_peering",
+    "bfdPim": false,
+    "underlayIpv6": false,
+    "bfdIsis": false,
+    "nveHoldDownTimer": 180,
+    "autoUniqueVrfLiteIpPrefix": false,
+    "ospfAuthentication": false,
+    "macsec": false,
+    "defaultQueuingPolicyOther": "queuing_policy_default_other",
+    "autoBgpNeighborDescription": true,
+    "mplsIsisAreaNumber": "0001",
+    "ipv6LinkLocal": true,
+    "autoSymmetricVrfLite": false,
+    "policyBasedRouting": false,
+    "vrfLiteSubnetTargetMask": 30,
+    "tenantRoutedMulticastIpv6": false,
+    "vpcPeerLinkPortChannelId": "500",
+    "isisAuthentication": false,
+    "perVrfLoopbackAutoProvision": false,
+    "replicationMode": "multicast",
+    "anycastRendezvousPointIpRange": "10.254.254.0/24",
+    "vpcIpv6NeighborDiscoverySync": true,
+    "tcamAllocation": true,
+    "realTimeInterfaceStatisticsCollection": false,
+    "serviceNetworkVlanRange": "3000-3199",
+    "isisLevel": "level-2",
+    "targetSubnetMask": 30,
+    "autoSymmetricDefaultVrf": false,
+    "defaultQueuingPolicyRSeries": "queuing_policy_default_r_series",
+    "brownfieldNetworkNameFormat": "Auto_Net_VNI$$VNI$$_VLAN$$VLAN_ID$$",
+    "fabricVpcDomainId": false,
+    "vrfLiteSubnetRange": "10.33.0.0/16",
+    "nxapi": true,
+    "vrfLiteAutoConfig": "manual",
+    "greenfieldDebugFlag": "disable",
+    "vrfVlanRange": "2000-2299",
+    "vpcTorDelayRestoreTimer": 30,
+    "objectTrackingNumberRange": "100-299",
+    "pimHelloAuthentication": false,
+    "bfdAuthentication": false,
+    "bgpLoopbackId": 0,
+    "nveLoopbackIpRange": "10.3.0.0/22",
+    "vpcPeerKeepAliveOption": "management",
+    "autoVrfLiteDefaultVrf": false,
+    "aimlQos": false,
+    "ipv6SubnetTargetMask": 126,
+    "strictConfigComplianceMode": false,
+    "brownfieldSkipOverlayNetworkAttachments": false,
+    "vpcPeerLinkVlan": "3600",
+    "nxapiHttpPort": 80,
+    "bgpAuthentication": false,
+    "leafTorIdRange": false,
+    "rendezvousPointMode": "asm",
+    "bfdOspf": false,
+    "bgpLoopbackIpRange": "10.2.0.0/22",
+    "aaa": false,
+    "overlayMode": "cli",
+    "autoGenerateMulticastGroupAddress": false,
+    "stpRootOption": "unmanaged",
+    "perVrfLoopbackAutoProvisionIpv6": false,
+    "localDhcpServer": false,
+    "bgpAuthenticationKeyType": "3des",
+    "siteId": "100",
+    "bgpAsn": "100",
+    "nextGenerationOAM": true,
+    "cdp": false,
+    "l3VniNoVlanDefaultOption": false,
+    "vrfLiteMacsec": false,
+    "vrfExtensionTemplate": "Default_VRF_Extension_Universal",
+    "tenantRoutedMulticast": false,
+    "nxapiHttp": true,
+    "routeMapSequenceNumberRange": "1-65534",
+    "networkVlanRange": "2300-2999",
+    "staticUnderlayIpAllocation": false,
+    "heartbeatInterval": 190,
+    "mplsHandoff": false,
+    "bootstrapSubnetCollection": [],
+    "powerRedundancyMode": "redundant",
+    "bfd": false,
+    "anycastGatewayMac": "2020.0000.00aa",
+    "vrfRouteImportIdReallocation": false,
+    "linkStateRoutingTag": "UNDERLAY",
+    "rendezvousPointLoopbackId": 254,
+    "aimlQosPolicy": "400G",
+    "ngoamSouthBoundLoopDetect": false,
+    "linkStateRoutingProtocol": "ospf",
+    "networkExtensionTemplate": "Default_Network_Extension_Universal",
+    "vrfLiteIpv6SubnetRange": "fd00::a33:0/112",
+    "fabricMtu": 9216,
+    "vpcDomainIdRange": "1-1000",
+    "hostInterfaceAdminState": true,
+    "bfdIbgp": false,
+    "vpcAutoRecoveryTimer": 360,
+    "isisAreaNumber": "0001",
+    "snmpTrap": true,
+    "subInterfaceDot1qRange": "2-511",
+    "privateVlan": false,
+    "networkTemplate": "Default_Network_Universal",
+    "defaultQueuingPolicy": false,
+    "allowVlanOnLeafTorPairing": "none",
+    "vrfLiteIpv6SubnetTargetMask": 126,
+    "anycastBorderGatewayAdvertisePhysicalIp": false,
+    "rendezvousPointCount": 2,
+    "name": "site1",
+    "performanceMonitoring": false,
+    "nveLoopbackId": 1,
+    "vpcDelayRestoreTimer": 150,
+    "nxapiHttpsPort": 443,
+    "vpcPeerLinkEnableNativeVlan": false,
+    "l2HostInterfaceMtu": 9216,
+    "coppPolicy": "strict",
+    "day0Bootstrap": false,
+    "advertisePhysicalIpOnBorder": true,
+    "vrfTemplate": "Default_VRF_Universal",
+    "ospfAreaId": "0.0.0.0",
+    "tenantDhcp": true,
+    "routeReflectorCount": 2,
+    "inbandManagement": false,
+    "underlayMulticastGroupAddressLimit": 128,
+    "ipServiceLevelAgreementIdRange": "10000-19999",
+    "intraFabricSubnetRange": "10.4.0.0/16",
+    "defaultQueuingPolicyCloudscale": "queuing_policy_default_8q_cloudscale",
+    "multicastGroupSubnet": "239.1.1.0/25",
+    "fabricInterfaceType": "p2p",
+    "fabricVpcQos": false,
+    "advancedSshOption": false,
+    "l2VniRange": "30000-49000"
+  },
+  "name": "site1",
+  "securityDomain": "all",
+  "telemetryCollection": false
+}
+2026-03-23 15:55:21  INFO      Processing request of type CallToolRequest
+2026-03-23 15:55:21  INFO      ──────────────────────────────────────────────────
+2026-03-23 15:55:21  INFO      >> TOOL    : get_fabrics
+2026-03-23 15:55:21  INFO         GET https://10.212.212.80/api/v1/manage/fabricsSummaryBrief
+2026-03-23 15:55:21  INFO      HTTP Request: GET https://10.212.212.80/api/v1/manage/fabricsSummaryBrief "HTTP/1.1 200 OK"
+2026-03-23 15:55:21  INFO         STATUS  : 200  (68 ms)
+2026-03-23 15:55:21  INFO         RESULT  : dict — exact LLM payload below:
+2026-03-23 15:55:21  INFO         LLM PAYLOAD:
+{
+  "fabrics": [
+    {
+      "alertSuspend": "disabled",
+      "bgpAsn": "100",
+      "displayFabricType": "vxlanIbgp",
+      "fabricName": "site1",
+      "featureUsage": {
+        "controller": "NDFC411"
+      },
+      "licenseTier": "premier",
+      "local": true,
+      "location": {
+        "latitude": 37.33939,
+        "longitude": -121.89496
+      },
+      "ownerCluster": "NDFC411",
+      "securityDomain": "all",
+      "type": "vxlanIbgp"
+    }
+  ]
+}
+2026-03-23 15:55:39  INFO      Processing request of type CallToolRequest
+2026-03-23 15:55:39  INFO      ──────────────────────────────────────────────────
+2026-03-23 15:55:39  INFO      >> TOOL    : get_switches
+2026-03-23 15:55:39  INFO         GET https://10.212.212.80/api/v1/manage/fabrics/site1/switches
+2026-03-23 15:55:39  INFO      HTTP Request: GET https://10.212.212.80/api/v1/manage/fabrics/site1/switches "HTTP/1.1 200 OK"
+2026-03-23 15:55:39  INFO         STATUS  : 200  (150 ms)
+2026-03-23 15:55:39  INFO         RESULT  : dict — exact LLM payload below:
+2026-03-23 15:55:39  INFO         LLM PAYLOAD:
+{
+  "meta": {
+    "counts": {
+      "remaining": 0,
+      "total": 3
+    }
+  },
+  "switches": [
+    {
+      "additionalData": {
+        "configSyncStatus": "inSync",
+        "discoveryStatus": "ok",
+        "domainName": "",
+        "hypershieldConnectivityStatus": "notApplicable",
+        "hypershieldTenant": "",
+        "meta": {
+          "switchDbId": 66760,
+          "switchUuid": "DCNM-UUID-66790"
+        },
+        "remoteCredentialStore": "local",
+        "smartSwitch": false,
+        "sourceInterfaceName": "mgmt0",
+        "sourceVrfName": "management",
+        "systemMode": "normal",
+        "usage": "others",
+        "username": "admin",
+        "vendor": "Cisco"
+      },
+      "advisoryLevel": "none",
+      "alertSuspend": "disabled",
+      "anomalyLevel": "minor",
+      "fabricManagementIp": "10.211.211.11",
+      "fabricName": "site1",
+      "fabricType": "vxlanIbgp",
+      "hostname": "leaf1",
+      "model": "N9K-C9300v",
+      "serialNumber": "9ZJR6TS70TU",
+      "softwareVersion": "10.3(1)",
+      "switchId": "9ZJR6TS70TU",
+      "switchRole": "leaf",
+      "systemUpTime": "02:44:25",
+      "vpcConfigured": false
+    },
+    {
+      "additionalData": {
+        "configSyncStatus": "inSync",
+        "discoveryStatus": "ok",
+        "domainName": "",
+        "hypershieldConnectivityStatus": "notApplicable",
+        "hypershieldTenant": "",
+        "meta": {
+          "switchDbId": 66810,
+          "switchUuid": "DCNM-UUID-66840"
+        },
+        "remoteCredentialStore": "local",
+        "smartSwitch": false,
+        "sourceInterfaceName": "mgmt0",
+        "sourceVrfName": "management",
+        "systemMode": "normal",
+        "usage": "others",
+        "username": "admin",
+        "vendor": "Cisco"
+      },
+      "advisoryLevel": "none",
+      "alertSuspend": "disabled",
+      "anomalyLevel": "minor",
+      "fabricManagementIp": "10.211.211.12",
+      "fabricName": "site1",
+      "fabricType": "vxlanIbgp",
+      "hostname": "leaf2",
+      "model": "N9K-C9300v",
+      "serialNumber": "9KQL67KUVBA",
+      "softwareVersion": "10.3(1)",
+      "switchId": "9KQL67KUVBA",
+      "switchRole": "leaf",
+      "systemUpTime": "02:44:29",
+      "vpcConfigured": false
+    },
+    {
+      "additionalData": {
+        "configSyncStatus": "inSync",
+        "discoveryStatus": "ok",
+        "domainName": "",
+        "hypershieldConnectivityStatus": "notApplicable",
+        "hypershieldTenant": "",
+        "meta": {
+          "switchDbId": 66860,
+          "switchUuid": "DCNM-UUID-66890"
+        },
+        "remoteCredentialStore": "local",
+        "smartSwitch": false,
+        "sourceInterfaceName": "mgmt0",
+        "sourceVrfName": "management",
+        "systemMode": "normal",
+        "usage": "others",
+        "username": "admin",
+        "vendor": "Cisco"
+      },
+      "advisoryLevel": "none",
+      "alertSuspend": "disabled",
+      "anomalyLevel": "minor",
+      "fabricManagementIp": "10.211.211.10",
+      "fabricName": "site1",
+      "fabricType": "vxlanIbgp",
+      "hostname": "spine1",
+      "model": "N9K-C9300v",
+      "serialNumber": "9LEKINL53HH",
+      "softwareVersion": "10.3(1)",
+      "switchId": "9LEKINL53HH",
+      "switchRole": "borderGatewaySpine",
+      "systemUpTime": "02:44:27",
+      "vpcConfigured": false
+    }
+  ]
+}
+2026-03-23 15:56:03  INFO      Processing request of type CallToolRequest
+2026-03-23 15:56:03  INFO      ──────────────────────────────────────────────────
+2026-03-23 15:56:03  INFO      >> TOOL    : get_interfaces[switch]
+2026-03-23 15:56:03  INFO         GET https://10.212.212.80/appcenter/cisco/ndfc/api/v1/lan-fabric/rest/interface
+2026-03-23 15:56:03  INFO         PARAMS  : {'serialNumber': '9ZJR6TS70TU'}
+2026-03-23 15:56:04  INFO      HTTP Request: GET https://10.212.212.80/appcenter/cisco/ndfc/api/v1/lan-fabric/rest/interface?serialNumber=9ZJR6TS70TU "HTTP/1.1 200 OK"
+2026-03-23 15:56:04  INFO         STATUS  : 200  (156 ms)
+2026-03-23 15:56:04  INFO         RESULT  : 6 item(s) — exact LLM payload below:
+2026-03-23 15:56:04  INFO         LLM PAYLOAD:
+[
+  {
+    "policy": "int_trunk_host",
+    "interfaces": [
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/29",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74860",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/29",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/27",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74870",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/27",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/28",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74880",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/28",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/25",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74890",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/25",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/26",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74900",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/26",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/23",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74910",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/23",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/24",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74920",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/24",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/21",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74930",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/21",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/22",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74940",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/22",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/9",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74950",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/9",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/63",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74960",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/63",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/8",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74970",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/8",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/64",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74980",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/64",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/20",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80030",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/20",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/61",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80050",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/61",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/62",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80090",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/62",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/5",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80120",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/5",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/60",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80130",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/60",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/38",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80150",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/38",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/39",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80170",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/39",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/36",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80190",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/36",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/37",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80250",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/37",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/34",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80270",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/34",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/35",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80290",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/35",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/32",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80310",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/32",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/33",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80350",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/33",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/30",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80380",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/30",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/31",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80410",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/31",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/49",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80440",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/49",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/47",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80470",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/47",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/48",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80500",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/48",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/45",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80530",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/45",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/46",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80560",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/46",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/43",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80590",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/43",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/44",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80620",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/44",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/41",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80660",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/41",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/42",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80690",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/42",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/40",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80720",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/40",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/18",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80750",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/18",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/19",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80780",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/19",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/16",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80810",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/16",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/17",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80840",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/17",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/58",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80870",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/58",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/14",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80900",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/14",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/59",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80930",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/59",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/15",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80960",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/15",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/12",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80990",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/12",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/56",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81020",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/56",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/57",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81040",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/57",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/13",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81070",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/13",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/10",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81100",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/10",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/54",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81130",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/54",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/11",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81160",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/11",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/55",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81190",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/55",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/52",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81220",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/52",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/53",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81250",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/53",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/50",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81280",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/50",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/51",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81310",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/51",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/4",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81340",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/4",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/3",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81380",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/3",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/2",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81410",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/2",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      }
+    ]
+  },
+  {
+    "policy": "int_mgmt",
+    "interfaces": [
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "mgmt0",
+        "nvPairs": {
+          "ADMIN_STATE": "true",
+          "PRIORITY": "900",
+          "POLICY_DESC": "",
+          "CONF": "  ip address 10.211.211.11/24",
+          "POLICY_ID": "POLICY-74710",
+          "INTF_NAME": "mgmt0",
+          "DESC": "",
+          "CDP_ENABLE": "true"
+        }
+      }
+    ]
+  },
+  {
+    "policy": "int_access_host",
+    "interfaces": [
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/7",
+        "nvPairs": {
+          "ENABLE_ERRDISABLE_ACL": "true",
+          "STORM_CONTROL_BCAST_LEVEL_PERCENT": "",
+          "ENABLE_PFC": "false",
+          "PRIORITY": "500",
+          "PTP": "false",
+          "STORM_CONTROL_BCAST_LEVEL_PPS": "",
+          "STORM_CONTROL_UCAST_LEVEL_PPS": "",
+          "INTF_NAME": "Ethernet1/7",
+          "DESC": "",
+          "QUEUING_POLICY": "",
+          "BPDUFILTER_ENABLED": "no",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "ACCESS_VLAN": "",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "NETFLOW_SAMPLER": "",
+          "LINK_TYPE": "auto",
+          "ENABLE_NETFLOW": "false",
+          "NEGOTIATE_AUTO": "true",
+          "POLICY_DESC": "",
+          "STORM_CONTROL_UCAST_LEVEL_PERCENT": "",
+          "DEBOUNCE_TIMER": "100",
+          "STORM_CONTROL_ACTION": "",
+          "ENABLE_ORPHAN_PORT": "false",
+          "MARK_DELETED": "false",
+          "DEBOUNCE_LINKUP_TIMER": "",
+          "FEC": "auto",
+          "BPDUGUARD_ENABLED": "true",
+          "NETFLOW_MONITOR": "",
+          "FABRIC_NAME": "site1",
+          "POLICY_ID": "POLICY-80040",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "CDP_ENABLE": "true",
+          "ENABLE_QOS": "false",
+          "ENABLE_STORM_CONTROL": "false",
+          "PORT_DUPLEX_MODE": "auto",
+          "QOS_POLICY": "",
+          "ENABLE_MONITOR": "false",
+          "STORM_CONTROL_MCAST_LEVEL_PPS": "",
+          "STORM_CONTROL_MCAST_LEVEL_PERCENT": "",
+          "ADMIN_STATE": "true",
+          "CONF": "",
+          "BANDWIDTH": "",
+          "INHERIT_BW": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/6",
+        "nvPairs": {
+          "ENABLE_ERRDISABLE_ACL": "true",
+          "STORM_CONTROL_BCAST_LEVEL_PERCENT": "",
+          "ENABLE_PFC": "false",
+          "PRIORITY": "500",
+          "PTP": "false",
+          "STORM_CONTROL_BCAST_LEVEL_PPS": "",
+          "STORM_CONTROL_UCAST_LEVEL_PPS": "",
+          "INTF_NAME": "Ethernet1/6",
+          "DESC": "",
+          "QUEUING_POLICY": "",
+          "BPDUFILTER_ENABLED": "no",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "ACCESS_VLAN": "",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "NETFLOW_SAMPLER": "",
+          "LINK_TYPE": "auto",
+          "ENABLE_NETFLOW": "false",
+          "NEGOTIATE_AUTO": "true",
+          "POLICY_DESC": "",
+          "STORM_CONTROL_UCAST_LEVEL_PERCENT": "",
+          "DEBOUNCE_TIMER": "100",
+          "STORM_CONTROL_ACTION": "",
+          "ENABLE_ORPHAN_PORT": "false",
+          "MARK_DELETED": "false",
+          "DEBOUNCE_LINKUP_TIMER": "",
+          "FEC": "auto",
+          "BPDUGUARD_ENABLED": "true",
+          "NETFLOW_MONITOR": "",
+          "FABRIC_NAME": "site1",
+          "POLICY_ID": "POLICY-80080",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "CDP_ENABLE": "true",
+          "ENABLE_QOS": "false",
+          "ENABLE_STORM_CONTROL": "false",
+          "PORT_DUPLEX_MODE": "auto",
+          "QOS_POLICY": "",
+          "ENABLE_MONITOR": "false",
+          "STORM_CONTROL_MCAST_LEVEL_PPS": "",
+          "STORM_CONTROL_MCAST_LEVEL_PERCENT": "",
+          "ADMIN_STATE": "true",
+          "CONF": "",
+          "BANDWIDTH": "",
+          "INHERIT_BW": ""
+        }
+      }
+    ]
+  },
+  {
+    "policy": "int_fabric_loopback_11_1",
+    "interfaces": [
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "loopback0",
+        "nvPairs": {
+          "V6IP": "",
+          "IP": "10.2.0.3",
+          "PRIORITY": "301",
+          "FABRIC_NAME": "site1",
+          "POLICY_ID": "POLICY-82420",
+          "INTF_NAME": "loopback0",
+          "DESC": "Routing loopback interface",
+          "ROUTE_MAP_TAG": "",
+          "OSPF_AREA_ID": "0.0.0.0",
+          "ADMIN_STATE": "true",
+          "OSPF_AUTH_KEY_ID": "",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "OSPF_AUTH_KEY": "",
+          "LINK_STATE_ROUTING_TAG": "UNDERLAY",
+          "SECONDARY_IP": "",
+          "REPLICATION_MODE": "Multicast"
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "loopback1",
+        "nvPairs": {
+          "V6IP": "",
+          "IP": "10.3.0.3",
+          "PRIORITY": "301",
+          "FABRIC_NAME": "site1",
+          "POLICY_ID": "POLICY-86100",
+          "INTF_NAME": "loopback1",
+          "DESC": "VTEP loopback interface",
+          "ROUTE_MAP_TAG": "",
+          "OSPF_AREA_ID": "0.0.0.0",
+          "ADMIN_STATE": "true",
+          "OSPF_AUTH_KEY_ID": "",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "OSPF_AUTH_KEY": "",
+          "LINK_STATE_ROUTING_TAG": "UNDERLAY",
+          "SECONDARY_IP": "",
+          "REPLICATION_MODE": "Multicast"
+        }
+      }
+    ]
+  },
+  {
+    "policy": "int_fabric_num_11_1",
+    "interfaces": [
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/1",
+        "nvPairs": {
+          "IS_TYPE": "level-2",
+          "CREATE_UPDATE": "true",
+          "EXTRA_CONF_INTRA_LINKS": "",
+          "PRIORITY": "310",
+          "PIM_HELLO_AUTH_KEY": "",
+          "PTP": "false",
+          "INTF_NAME": "Ethernet1/1",
+          "DESC": "connected-to-spine1-Ethernet1/1",
+          "MTU": "9216",
+          "SPEED": "Auto",
+          "BFD_AUTH_KEY": "",
+          "BFD_ECHO_DISABLE": "false",
+          "OSPF_AREA_ID": "0.0.0.0",
+          "AIML": "false",
+          "POLICY_DESC": "",
+          "BFD_AUTH_KEY_ID": "",
+          "V6IP": "",
+          "INBAND_POAP_DHCP_SERVERS": "",
+          "FEC": "auto",
+          "IP": "10.4.0.6",
+          "FABRIC_NAME": "site1",
+          "ISIS_P2P_ENABLE": "",
+          "IP_RM_ID": "357",
+          "SUBNET_RM_ID": "355",
+          "POLICY_ID": "POLICY-86330",
+          "V6PREFIX": "126",
+          "BFD_ENABLE": "false",
+          "ISIS_AUTH_KEYCHAIN_NAME": "",
+          "PORT_TYPE_FABRIC": "",
+          "PREFIX": "30",
+          "ADMIN_STATE": "true",
+          "OSPF_AUTH_KEY_ID": "",
+          "CONF": "",
+          "GUI_EDIT": "",
+          "OSPF_AUTH_KEY": "",
+          "REPLICATION_MODE": "Multicast"
+        }
+      }
+    ]
+  },
+  {
+    "policy": "int_nve",
+    "interfaces": [
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "nve1",
+        "nvPairs": {
+          "SOURCE_INTF_NAME": "loopback1",
+          "ANYCAST_INTF_NAME": "",
+          "ADMIN_STATE": "true",
+          "PRIORITY": "310",
+          "POLICY_DESC": "",
+          "FABRIC_NAME": "site1",
+          "CONF": "",
+          "POLICY_ID": "POLICY-86220",
+          "HD_TIME": "180",
+          "INTF_NAME": "nve1",
+          "DESC": "",
+          "MARK_DELETED": "false"
+        }
+      }
+    ]
+  }
+]
+2026-03-23 16:07:41  INFO      Processing request of type ListToolsRequest
+2026-03-23 16:07:53  INFO      Processing request of type CallToolRequest
+2026-03-23 16:07:53  INFO      ──────────────────────────────────────────────────
+2026-03-23 16:07:53  INFO      >> TOOL    : get_fabrics
+2026-03-23 16:07:53  INFO         GET https://10.212.212.80/api/v1/manage/fabricsSummaryBrief
+2026-03-23 16:07:53  INFO      HTTP Request: GET https://10.212.212.80/api/v1/manage/fabricsSummaryBrief "HTTP/1.1 200 OK"
+2026-03-23 16:07:53  INFO         STATUS  : 200  (59 ms)
+2026-03-23 16:07:53  INFO         RESULT  : dict — exact LLM payload below:
+2026-03-23 16:07:53  INFO         LLM PAYLOAD:
+{
+  "fabrics": [
+    {
+      "alertSuspend": "disabled",
+      "bgpAsn": "100",
+      "displayFabricType": "vxlanIbgp",
+      "fabricName": "site1",
+      "featureUsage": {
+        "controller": "NDFC411"
+      },
+      "licenseTier": "premier",
+      "local": true,
+      "location": {
+        "latitude": 37.33939,
+        "longitude": -121.89496
+      },
+      "ownerCluster": "NDFC411",
+      "securityDomain": "all",
+      "type": "vxlanIbgp"
+    }
+  ]
+}
+2026-03-23 16:08:08  INFO      Processing request of type CallToolRequest
+2026-03-23 16:08:08  INFO      ──────────────────────────────────────────────────
+2026-03-23 16:08:08  INFO      >> TOOL    : get_switches
+2026-03-23 16:08:08  INFO         GET https://10.212.212.80/api/v1/manage/fabrics/site1/switches
+2026-03-23 16:08:08  INFO      HTTP Request: GET https://10.212.212.80/api/v1/manage/fabrics/site1/switches "HTTP/1.1 200 OK"
+2026-03-23 16:08:08  INFO         STATUS  : 200  (147 ms)
+2026-03-23 16:08:08  INFO         RESULT  : dict — exact LLM payload below:
+2026-03-23 16:08:08  INFO         LLM PAYLOAD:
+{
+  "meta": {
+    "counts": {
+      "remaining": 0,
+      "total": 3
+    }
+  },
+  "switches": [
+    {
+      "additionalData": {
+        "configSyncStatus": "inSync",
+        "discoveryStatus": "ok",
+        "domainName": "",
+        "hypershieldConnectivityStatus": "notApplicable",
+        "hypershieldTenant": "",
+        "meta": {
+          "switchDbId": 66760,
+          "switchUuid": "DCNM-UUID-66790"
+        },
+        "remoteCredentialStore": "local",
+        "smartSwitch": false,
+        "sourceInterfaceName": "mgmt0",
+        "sourceVrfName": "management",
+        "systemMode": "normal",
+        "usage": "others",
+        "username": "admin",
+        "vendor": "Cisco"
+      },
+      "advisoryLevel": "none",
+      "alertSuspend": "disabled",
+      "anomalyLevel": "minor",
+      "fabricManagementIp": "10.211.211.11",
+      "fabricName": "site1",
+      "fabricType": "vxlanIbgp",
+      "hostname": "leaf1",
+      "model": "N9K-C9300v",
+      "serialNumber": "9ZJR6TS70TU",
+      "softwareVersion": "10.3(1)",
+      "switchId": "9ZJR6TS70TU",
+      "switchRole": "leaf",
+      "systemUpTime": "02:56:51",
+      "vpcConfigured": false
+    },
+    {
+      "additionalData": {
+        "configSyncStatus": "inSync",
+        "discoveryStatus": "ok",
+        "domainName": "",
+        "hypershieldConnectivityStatus": "notApplicable",
+        "hypershieldTenant": "",
+        "meta": {
+          "switchDbId": 66810,
+          "switchUuid": "DCNM-UUID-66840"
+        },
+        "remoteCredentialStore": "local",
+        "smartSwitch": false,
+        "sourceInterfaceName": "mgmt0",
+        "sourceVrfName": "management",
+        "systemMode": "normal",
+        "usage": "others",
+        "username": "admin",
+        "vendor": "Cisco"
+      },
+      "advisoryLevel": "none",
+      "alertSuspend": "disabled",
+      "anomalyLevel": "minor",
+      "fabricManagementIp": "10.211.211.12",
+      "fabricName": "site1",
+      "fabricType": "vxlanIbgp",
+      "hostname": "leaf2",
+      "model": "N9K-C9300v",
+      "serialNumber": "9KQL67KUVBA",
+      "softwareVersion": "10.3(1)",
+      "switchId": "9KQL67KUVBA",
+      "switchRole": "leaf",
+      "systemUpTime": "02:56:55",
+      "vpcConfigured": false
+    },
+    {
+      "additionalData": {
+        "configSyncStatus": "inSync",
+        "discoveryStatus": "ok",
+        "domainName": "",
+        "hypershieldConnectivityStatus": "notApplicable",
+        "hypershieldTenant": "",
+        "meta": {
+          "switchDbId": 66860,
+          "switchUuid": "DCNM-UUID-66890"
+        },
+        "remoteCredentialStore": "local",
+        "smartSwitch": false,
+        "sourceInterfaceName": "mgmt0",
+        "sourceVrfName": "management",
+        "systemMode": "normal",
+        "usage": "others",
+        "username": "admin",
+        "vendor": "Cisco"
+      },
+      "advisoryLevel": "none",
+      "alertSuspend": "disabled",
+      "anomalyLevel": "minor",
+      "fabricManagementIp": "10.211.211.10",
+      "fabricName": "site1",
+      "fabricType": "vxlanIbgp",
+      "hostname": "spine1",
+      "model": "N9K-C9300v",
+      "serialNumber": "9LEKINL53HH",
+      "softwareVersion": "10.3(1)",
+      "switchId": "9LEKINL53HH",
+      "switchRole": "borderGatewaySpine",
+      "systemUpTime": "02:56:54",
+      "vpcConfigured": false
+    }
+  ]
+}
+2026-03-23 16:08:38  INFO      Processing request of type CallToolRequest
+2026-03-23 16:08:38  INFO      ──────────────────────────────────────────────────
+2026-03-23 16:08:38  INFO      >> TOOL    : get_interfaces[switch]
+2026-03-23 16:08:38  INFO         GET https://10.212.212.80/appcenter/cisco/ndfc/api/v1/lan-fabric/rest/interface
+2026-03-23 16:08:38  INFO         PARAMS  : {'serialNumber': '9ZJR6TS70TU'}
+2026-03-23 16:08:38  INFO      HTTP Request: GET https://10.212.212.80/appcenter/cisco/ndfc/api/v1/lan-fabric/rest/interface?serialNumber=9ZJR6TS70TU "HTTP/1.1 200 OK"
+2026-03-23 16:08:38  INFO         STATUS  : 200  (71 ms)
+2026-03-23 16:08:38  INFO         RESULT  : 6 item(s) — exact LLM payload below:
+2026-03-23 16:08:38  INFO         LLM PAYLOAD:
+[
+  {
+    "policy": "int_trunk_host",
+    "interfaces": [
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/29",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74860",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/29",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/27",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74870",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/27",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/28",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74880",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/28",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/25",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74890",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/25",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/26",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74900",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/26",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/23",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74910",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/23",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/24",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74920",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/24",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/21",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74930",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/21",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/22",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74940",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/22",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/9",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74950",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/9",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/63",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74960",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/63",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/8",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74970",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/8",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/64",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-74980",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/64",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/20",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80030",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/20",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/61",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80050",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/61",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/62",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80090",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/62",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/5",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80120",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/5",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/60",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80130",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/60",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/38",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80150",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/38",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/39",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80170",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/39",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/36",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80190",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/36",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/37",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80250",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/37",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/34",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80270",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/34",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/35",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80290",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/35",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/32",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80310",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/32",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/33",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80350",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/33",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/30",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80380",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/30",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/31",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80410",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/31",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/49",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80440",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/49",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/47",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80470",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/47",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/48",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80500",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/48",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/45",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80530",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/45",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/46",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80560",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/46",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/43",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80590",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/43",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/44",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80620",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/44",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/41",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80660",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/41",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/42",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80690",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/42",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/40",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80720",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/40",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/18",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80750",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/18",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/19",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80780",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/19",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/16",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80810",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/16",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/17",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80840",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/17",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/58",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80870",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/58",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/14",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80900",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/14",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/59",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80930",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/59",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/15",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80960",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/15",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/12",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-80990",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/12",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/56",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81020",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/56",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/57",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81040",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/57",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/13",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81070",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/13",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/10",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81100",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/10",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/54",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81130",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/54",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/11",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81160",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/11",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/55",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81190",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/55",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/52",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81220",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/52",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/53",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81250",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/53",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/50",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81280",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/50",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/51",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81310",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/51",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/4",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81340",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/4",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/3",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81380",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/3",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/2",
+        "nvPairs": {
+          "BPDUGUARD_ENABLED": "no",
+          "NETFLOW_MONITOR": "",
+          "PRIORITY": "450",
+          "POLICY_ID": "POLICY-81410",
+          "PTP": "false",
+          "DESC": "",
+          "INTF_NAME": "Ethernet1/2",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "ENABLE_NETFLOW": "false",
+          "ADMIN_STATE": "true",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "ALLOWED_VLANS": "none",
+          "GF": ""
+        }
+      }
+    ]
+  },
+  {
+    "policy": "int_mgmt",
+    "interfaces": [
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "mgmt0",
+        "nvPairs": {
+          "ADMIN_STATE": "true",
+          "PRIORITY": "900",
+          "POLICY_DESC": "",
+          "CONF": "  ip address 10.211.211.11/24",
+          "POLICY_ID": "POLICY-74710",
+          "INTF_NAME": "mgmt0",
+          "DESC": "",
+          "CDP_ENABLE": "true"
+        }
+      }
+    ]
+  },
+  {
+    "policy": "int_access_host",
+    "interfaces": [
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/7",
+        "nvPairs": {
+          "ENABLE_ERRDISABLE_ACL": "true",
+          "STORM_CONTROL_BCAST_LEVEL_PERCENT": "",
+          "ENABLE_PFC": "false",
+          "PRIORITY": "500",
+          "PTP": "false",
+          "STORM_CONTROL_BCAST_LEVEL_PPS": "",
+          "STORM_CONTROL_UCAST_LEVEL_PPS": "",
+          "INTF_NAME": "Ethernet1/7",
+          "DESC": "",
+          "QUEUING_POLICY": "",
+          "BPDUFILTER_ENABLED": "no",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "ACCESS_VLAN": "",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "NETFLOW_SAMPLER": "",
+          "LINK_TYPE": "auto",
+          "ENABLE_NETFLOW": "false",
+          "NEGOTIATE_AUTO": "true",
+          "POLICY_DESC": "",
+          "STORM_CONTROL_UCAST_LEVEL_PERCENT": "",
+          "DEBOUNCE_TIMER": "100",
+          "STORM_CONTROL_ACTION": "",
+          "ENABLE_ORPHAN_PORT": "false",
+          "MARK_DELETED": "false",
+          "DEBOUNCE_LINKUP_TIMER": "",
+          "FEC": "auto",
+          "BPDUGUARD_ENABLED": "true",
+          "NETFLOW_MONITOR": "",
+          "FABRIC_NAME": "site1",
+          "POLICY_ID": "POLICY-80040",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "CDP_ENABLE": "true",
+          "ENABLE_QOS": "false",
+          "ENABLE_STORM_CONTROL": "false",
+          "PORT_DUPLEX_MODE": "auto",
+          "QOS_POLICY": "",
+          "ENABLE_MONITOR": "false",
+          "STORM_CONTROL_MCAST_LEVEL_PPS": "",
+          "STORM_CONTROL_MCAST_LEVEL_PERCENT": "",
+          "ADMIN_STATE": "true",
+          "CONF": "",
+          "BANDWIDTH": "",
+          "INHERIT_BW": ""
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/6",
+        "nvPairs": {
+          "ENABLE_ERRDISABLE_ACL": "true",
+          "STORM_CONTROL_BCAST_LEVEL_PERCENT": "",
+          "ENABLE_PFC": "false",
+          "PRIORITY": "500",
+          "PTP": "false",
+          "STORM_CONTROL_BCAST_LEVEL_PPS": "",
+          "STORM_CONTROL_UCAST_LEVEL_PPS": "",
+          "INTF_NAME": "Ethernet1/6",
+          "DESC": "",
+          "QUEUING_POLICY": "",
+          "BPDUFILTER_ENABLED": "no",
+          "MTU": "jumbo",
+          "SPEED": "Auto",
+          "ACCESS_VLAN": "",
+          "SERIAL_NUMBER": "9ZJR6TS70TU",
+          "NETFLOW_SAMPLER": "",
+          "LINK_TYPE": "auto",
+          "ENABLE_NETFLOW": "false",
+          "NEGOTIATE_AUTO": "true",
+          "POLICY_DESC": "",
+          "STORM_CONTROL_UCAST_LEVEL_PERCENT": "",
+          "DEBOUNCE_TIMER": "100",
+          "STORM_CONTROL_ACTION": "",
+          "ENABLE_ORPHAN_PORT": "false",
+          "MARK_DELETED": "false",
+          "DEBOUNCE_LINKUP_TIMER": "",
+          "FEC": "auto",
+          "BPDUGUARD_ENABLED": "true",
+          "NETFLOW_MONITOR": "",
+          "FABRIC_NAME": "site1",
+          "POLICY_ID": "POLICY-80080",
+          "PORTTYPE_FAST_ENABLED": "true",
+          "CDP_ENABLE": "true",
+          "ENABLE_QOS": "false",
+          "ENABLE_STORM_CONTROL": "false",
+          "PORT_DUPLEX_MODE": "auto",
+          "QOS_POLICY": "",
+          "ENABLE_MONITOR": "false",
+          "STORM_CONTROL_MCAST_LEVEL_PPS": "",
+          "STORM_CONTROL_MCAST_LEVEL_PERCENT": "",
+          "ADMIN_STATE": "true",
+          "CONF": "",
+          "BANDWIDTH": "",
+          "INHERIT_BW": ""
+        }
+      }
+    ]
+  },
+  {
+    "policy": "int_fabric_loopback_11_1",
+    "interfaces": [
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "loopback0",
+        "nvPairs": {
+          "V6IP": "",
+          "IP": "10.2.0.3",
+          "PRIORITY": "301",
+          "FABRIC_NAME": "site1",
+          "POLICY_ID": "POLICY-82420",
+          "INTF_NAME": "loopback0",
+          "DESC": "Routing loopback interface",
+          "ROUTE_MAP_TAG": "",
+          "OSPF_AREA_ID": "0.0.0.0",
+          "ADMIN_STATE": "true",
+          "OSPF_AUTH_KEY_ID": "",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "OSPF_AUTH_KEY": "",
+          "LINK_STATE_ROUTING_TAG": "UNDERLAY",
+          "SECONDARY_IP": "",
+          "REPLICATION_MODE": "Multicast"
+        }
+      },
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "loopback1",
+        "nvPairs": {
+          "V6IP": "",
+          "IP": "10.3.0.3",
+          "PRIORITY": "301",
+          "FABRIC_NAME": "site1",
+          "POLICY_ID": "POLICY-86100",
+          "INTF_NAME": "loopback1",
+          "DESC": "VTEP loopback interface",
+          "ROUTE_MAP_TAG": "",
+          "OSPF_AREA_ID": "0.0.0.0",
+          "ADMIN_STATE": "true",
+          "OSPF_AUTH_KEY_ID": "",
+          "POLICY_DESC": "",
+          "CONF": "",
+          "OSPF_AUTH_KEY": "",
+          "LINK_STATE_ROUTING_TAG": "UNDERLAY",
+          "SECONDARY_IP": "",
+          "REPLICATION_MODE": "Multicast"
+        }
+      }
+    ]
+  },
+  {
+    "policy": "int_fabric_num_11_1",
+    "interfaces": [
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "Ethernet1/1",
+        "nvPairs": {
+          "IS_TYPE": "level-2",
+          "CREATE_UPDATE": "true",
+          "EXTRA_CONF_INTRA_LINKS": "",
+          "PRIORITY": "310",
+          "PIM_HELLO_AUTH_KEY": "",
+          "PTP": "false",
+          "INTF_NAME": "Ethernet1/1",
+          "DESC": "connected-to-spine1-Ethernet1/1",
+          "MTU": "9216",
+          "SPEED": "Auto",
+          "BFD_AUTH_KEY": "",
+          "BFD_ECHO_DISABLE": "false",
+          "OSPF_AREA_ID": "0.0.0.0",
+          "AIML": "false",
+          "POLICY_DESC": "",
+          "BFD_AUTH_KEY_ID": "",
+          "V6IP": "",
+          "INBAND_POAP_DHCP_SERVERS": "",
+          "FEC": "auto",
+          "IP": "10.4.0.6",
+          "FABRIC_NAME": "site1",
+          "ISIS_P2P_ENABLE": "",
+          "IP_RM_ID": "357",
+          "SUBNET_RM_ID": "355",
+          "POLICY_ID": "POLICY-86330",
+          "V6PREFIX": "126",
+          "BFD_ENABLE": "false",
+          "ISIS_AUTH_KEYCHAIN_NAME": "",
+          "PORT_TYPE_FABRIC": "",
+          "PREFIX": "30",
+          "ADMIN_STATE": "true",
+          "OSPF_AUTH_KEY_ID": "",
+          "CONF": "",
+          "GUI_EDIT": "",
+          "OSPF_AUTH_KEY": "",
+          "REPLICATION_MODE": "Multicast"
+        }
+      }
+    ]
+  },
+  {
+    "policy": "int_nve",
+    "interfaces": [
+      {
+        "serialNumber": "9ZJR6TS70TU",
+        "ifName": "nve1",
+        "nvPairs": {
+          "SOURCE_INTF_NAME": "loopback1",
+          "ANYCAST_INTF_NAME": "",
+          "ADMIN_STATE": "true",
+          "PRIORITY": "310",
+          "POLICY_DESC": "",
+          "FABRIC_NAME": "site1",
+          "CONF": "",
+          "POLICY_ID": "POLICY-86220",
+          "HD_TIME": "180",
+          "INTF_NAME": "nve1",
+          "DESC": "",
+          "MARK_DELETED": "false"
+        }
+      }
+    ]
+  }
+]
+2026-03-23 16:12:55  INFO      Processing request of type CallToolRequest
+2026-03-23 16:12:55  INFO      ──────────────────────────────────────────────────
+2026-03-23 16:12:55  INFO      >> TOOL    : get_fabrics
+2026-03-23 16:12:55  INFO         GET https://10.212.212.80/api/v1/manage/fabricsSummaryBrief
+2026-03-23 16:12:55  INFO      HTTP Request: GET https://10.212.212.80/api/v1/manage/fabricsSummaryBrief "HTTP/1.1 200 OK"
+2026-03-23 16:12:55  INFO         STATUS  : 200  (62 ms)
+2026-03-23 16:12:55  INFO         RESULT  : dict — exact LLM payload below:
+2026-03-23 16:12:55  INFO         LLM PAYLOAD:
+{
+  "fabrics": [
+    {
+      "alertSuspend": "disabled",
+      "bgpAsn": "100",
+      "displayFabricType": "vxlanIbgp",
+      "fabricName": "site1",
+      "featureUsage": {
+        "controller": "NDFC411"
+      },
+      "licenseTier": "premier",
+      "local": true,
+      "location": {
+        "latitude": 37.33939,
+        "longitude": -121.89496
+      },
+      "ownerCluster": "NDFC411",
+      "securityDomain": "all",
+      "type": "vxlanIbgp"
+    }
+  ]
+}
+2026-03-23 16:13:12  INFO      Processing request of type CallToolRequest
+2026-03-23 16:13:12  INFO      ──────────────────────────────────────────────────
+2026-03-23 16:13:12  INFO      >> TOOL    : get_fabric_detail
+2026-03-23 16:13:12  INFO         GET https://10.212.212.80/api/v1/manage/fabrics/site1
+2026-03-23 16:13:12  INFO      HTTP Request: GET https://10.212.212.80/api/v1/manage/fabrics/site1 "HTTP/1.1 200 OK"
+2026-03-23 16:13:12  INFO         STATUS  : 200  (176 ms)
+2026-03-23 16:13:12  INFO         RESULT  : dict — exact LLM payload below:
+2026-03-23 16:13:12  INFO         LLM PAYLOAD:
+{
+  "alertSuspend": "disabled",
+  "category": "fabric",
+  "externalStreamingSettings": {
+    "email": [],
+    "messageBus": [],
+    "syslog": {
+      "collectionSettings": {
+        "anomalies": []
+      },
+      "facility": "",
+      "servers": []
+    }
+  },
+  "licenseTier": "premier",
+  "location": {
+    "latitude": 37.33939,
+    "longitude": -121.89496
+  },
+  "management": {
+    "type": "vxlanIbgp",
+    "netflowSettings": {
+      "netflow": false
+    },
+    "vpcLayer3PeerRouter": true,
+    "ptp": false,
+    "l3VniRange": "50000-59000",
+    "securityGroupTag": false,
+    "advertisePhysicalIp": false,
+    "fabricVpcQosPolicyName": "spine_qos_for_fabric_vpc_peering",
+    "bfdPim": false,
+    "underlayIpv6": false,
+    "bfdIsis": false,
+    "nveHoldDownTimer": 180,
+    "autoUniqueVrfLiteIpPrefix": false,
+    "ospfAuthentication": false,
+    "macsec": false,
+    "defaultQueuingPolicyOther": "queuing_policy_default_other",
+    "autoBgpNeighborDescription": true,
+    "mplsIsisAreaNumber": "0001",
+    "ipv6LinkLocal": true,
+    "autoSymmetricVrfLite": false,
+    "policyBasedRouting": false,
+    "vrfLiteSubnetTargetMask": 30,
+    "tenantRoutedMulticastIpv6": false,
+    "vpcPeerLinkPortChannelId": "500",
+    "isisAuthentication": false,
+    "perVrfLoopbackAutoProvision": false,
+    "replicationMode": "multicast",
+    "anycastRendezvousPointIpRange": "10.254.254.0/24",
+    "vpcIpv6NeighborDiscoverySync": true,
+    "tcamAllocation": true,
+    "realTimeInterfaceStatisticsCollection": false,
+    "serviceNetworkVlanRange": "3000-3199",
+    "isisLevel": "level-2",
+    "targetSubnetMask": 30,
+    "autoSymmetricDefaultVrf": false,
+    "defaultQueuingPolicyRSeries": "queuing_policy_default_r_series",
+    "brownfieldNetworkNameFormat": "Auto_Net_VNI$$VNI$$_VLAN$$VLAN_ID$$",
+    "fabricVpcDomainId": false,
+    "vrfLiteSubnetRange": "10.33.0.0/16",
+    "nxapi": true,
+    "vrfLiteAutoConfig": "manual",
+    "greenfieldDebugFlag": "disable",
+    "vrfVlanRange": "2000-2299",
+    "vpcTorDelayRestoreTimer": 30,
+    "objectTrackingNumberRange": "100-299",
+    "pimHelloAuthentication": false,
+    "bfdAuthentication": false,
+    "bgpLoopbackId": 0,
+    "nveLoopbackIpRange": "10.3.0.0/22",
+    "vpcPeerKeepAliveOption": "management",
+    "autoVrfLiteDefaultVrf": false,
+    "aimlQos": false,
+    "ipv6SubnetTargetMask": 126,
+    "strictConfigComplianceMode": false,
+    "brownfieldSkipOverlayNetworkAttachments": false,
+    "vpcPeerLinkVlan": "3600",
+    "nxapiHttpPort": 80,
+    "bgpAuthentication": false,
+    "leafTorIdRange": false,
+    "rendezvousPointMode": "asm",
+    "bfdOspf": false,
+    "bgpLoopbackIpRange": "10.2.0.0/22",
+    "aaa": false,
+    "overlayMode": "cli",
+    "autoGenerateMulticastGroupAddress": false,
+    "stpRootOption": "unmanaged",
+    "perVrfLoopbackAutoProvisionIpv6": false,
+    "localDhcpServer": false,
+    "bgpAuthenticationKeyType": "3des",
+    "siteId": "100",
+    "bgpAsn": "100",
+    "nextGenerationOAM": true,
+    "cdp": false,
+    "l3VniNoVlanDefaultOption": false,
+    "vrfLiteMacsec": false,
+    "vrfExtensionTemplate": "Default_VRF_Extension_Universal",
+    "tenantRoutedMulticast": false,
+    "nxapiHttp": true,
+    "routeMapSequenceNumberRange": "1-65534",
+    "networkVlanRange": "2300-2999",
+    "staticUnderlayIpAllocation": false,
+    "heartbeatInterval": 190,
+    "mplsHandoff": false,
+    "bootstrapSubnetCollection": [],
+    "powerRedundancyMode": "redundant",
+    "bfd": false,
+    "anycastGatewayMac": "2020.0000.00aa",
+    "vrfRouteImportIdReallocation": false,
+    "linkStateRoutingTag": "UNDERLAY",
+    "rendezvousPointLoopbackId": 254,
+    "aimlQosPolicy": "400G",
+    "ngoamSouthBoundLoopDetect": false,
+    "linkStateRoutingProtocol": "ospf",
+    "networkExtensionTemplate": "Default_Network_Extension_Universal",
+    "vrfLiteIpv6SubnetRange": "fd00::a33:0/112",
+    "fabricMtu": 9216,
+    "vpcDomainIdRange": "1-1000",
+    "hostInterfaceAdminState": true,
+    "bfdIbgp": false,
+    "vpcAutoRecoveryTimer": 360,
+    "isisAreaNumber": "0001",
+    "snmpTrap": true,
+    "subInterfaceDot1qRange": "2-511",
+    "privateVlan": false,
+    "networkTemplate": "Default_Network_Universal",
+    "defaultQueuingPolicy": false,
+    "allowVlanOnLeafTorPairing": "none",
+    "vrfLiteIpv6SubnetTargetMask": 126,
+    "anycastBorderGatewayAdvertisePhysicalIp": false,
+    "rendezvousPointCount": 2,
+    "name": "site1",
+    "performanceMonitoring": false,
+    "nveLoopbackId": 1,
+    "vpcDelayRestoreTimer": 150,
+    "nxapiHttpsPort": 443,
+    "vpcPeerLinkEnableNativeVlan": false,
+    "l2HostInterfaceMtu": 9216,
+    "coppPolicy": "strict",
+    "day0Bootstrap": false,
+    "advertisePhysicalIpOnBorder": true,
+    "vrfTemplate": "Default_VRF_Universal",
+    "ospfAreaId": "0.0.0.0",
+    "tenantDhcp": true,
+    "routeReflectorCount": 2,
+    "inbandManagement": false,
+    "underlayMulticastGroupAddressLimit": 128,
+    "ipServiceLevelAgreementIdRange": "10000-19999",
+    "intraFabricSubnetRange": "10.4.0.0/16",
+    "defaultQueuingPolicyCloudscale": "queuing_policy_default_8q_cloudscale",
+    "multicastGroupSubnet": "239.1.1.0/25",
+    "fabricInterfaceType": "p2p",
+    "fabricVpcQos": false,
+    "advancedSshOption": false,
+    "l2VniRange": "30000-49000"
+  },
+  "name": "site1",
+  "securityDomain": "all",
+  "telemetryCollection": false
+}
